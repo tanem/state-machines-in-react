@@ -32,10 +32,11 @@ const collectProblems = (page: Page) => {
 // that starts the slide. It relies on Motion using a browser animation.
 const holdNextSlide = (menu: Locator) =>
   menu.evaluate(async (element) => {
-    const deadline = Date.now() + 5_000
+    // Longer than the action timeout, so that a failed action is what is reported.
+    const deadline = Date.now() + 10_000
     while (element.getAnimations().length === 0) {
       if (Date.now() > deadline) {
-        throw new Error('The menu did not start to slide')
+        throw new Error('No browser animation started on the menu')
       }
       await new Promise(requestAnimationFrame)
     }

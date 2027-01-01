@@ -19,7 +19,7 @@ A small React + TypeScript demo showing a slide-out menu driven by an XState sta
 
 ### Structure
 
-- `src/` — all application and test code
+- `src/` — application code and unit tests
   - `index.tsx` — entry point, renders the app into the DOM
   - `App.tsx` — root component, holds menu status state
   - `Menu.tsx` — state machine definition, animation logic, keyboard handling
@@ -30,6 +30,7 @@ A small React + TypeScript demo showing a slide-out menu driven by an XState sta
 - `index.html` — HTML entry point (root of project, references `/src/index.tsx`)
 - `public/` — static assets
 - `test/verify.spec.ts` — real-browser check, run by `npm run verify`
+- `playwright.config.ts` — Playwright configuration
 - `vite.config.ts` — Vite and Vitest configuration
 - `.github/workflows/ci.yml` — CI pipeline
 

@@ -15,7 +15,7 @@ npm run verify
 
 If Chromium is missing, run `npx playwright install --only-shell chromium` first.
 
-Then look at all four images in `verify-results/screenshots/`. A pass means the assertions held, not that the page looks right. For a failure, the output names a trace to open.
+If it passes, look at all four images in `verify-results/screenshots/`. A pass means the assertions held, not that the page looks right. For a failure, the output names a trace to open.
 
 The assertions are in `test/verify.spec.ts`. It pauses the slide part way to check `opening` and `closing`, so it does not show the slide at its real speed.
 
