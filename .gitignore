@@ -5,6 +5,7 @@
 
 # testing
 /coverage
+/verify-results
 
 # production
 /dist

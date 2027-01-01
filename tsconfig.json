@@ -21,6 +21,8 @@
     "types": ["vite/client", "vitest/globals"]
   },
   "include": [
-    "src"
+    "src",
+    "test",
+    "playwright.config.ts"
   ]
 }
