@@ -12,6 +12,7 @@
 
 # misc
 .DS_Store
+.playwright-cli
 *.local
 
 npm-debug.log*
