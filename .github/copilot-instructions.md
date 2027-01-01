@@ -19,7 +19,7 @@ A small React + TypeScript demo showing a slide-out menu driven by an XState sta
 
 ### Structure
 
-- `src/` — all application and test code
+- `src/` — application code and unit tests
   - `index.tsx` — entry point, renders the app into the DOM
   - `App.tsx` — root component, holds menu status state
   - `Menu.tsx` — state machine definition, animation logic, keyboard handling
@@ -29,6 +29,8 @@ A small React + TypeScript demo showing a slide-out menu driven by an XState sta
   - `styles.css` — global styles
 - `index.html` — HTML entry point (root of project, references `/src/index.tsx`)
 - `public/` — static assets
+- `test/verify.spec.ts` — real-browser check, run by `npm run verify`
+- `playwright.config.ts` — Playwright configuration
 - `vite.config.ts` — Vite and Vitest configuration
 - `.github/workflows/ci.yml` — CI pipeline
 
@@ -48,11 +50,12 @@ A small React + TypeScript demo showing a slide-out menu driven by an XState sta
 
 ## Testing
 
-- Tests use React Testing Library with `@testing-library/jest-dom/vitest` matchers.
-- Test runner is Vitest (configured in `vite.config.ts`).
-- Test files sit alongside source files with a `.test.tsx` suffix.
+- `npm run verify` checks the built app in a real browser. Before opening a PR, follow `.claude/skills/verify-state-machines-in-react/SKILL.md`.
+- Unit tests use React Testing Library with `@testing-library/jest-dom/vitest` matchers.
+- Unit test runner is Vitest (configured in `vite.config.ts`).
+- Unit test files sit alongside source files with a `.test.tsx` suffix.
 - Prefer `getByTestId` / `getByRole` queries.
-- Use `waitFor` for async state transitions.
+- In unit tests, use `waitFor` for async state transitions.
 
 ## Commits
 
