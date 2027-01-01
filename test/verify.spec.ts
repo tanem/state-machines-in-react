@@ -18,6 +18,11 @@ const collectProblems = (page: Page) => {
     if (response.status() >= 400) {
       problems.push(`${response.status()}: ${response.url()}`)
     }
+    // `vite preview` answers a request for a missing file with the page itself.
+    const isHtml = response.headers()['content-type']?.startsWith('text/html')
+    if (isHtml && !response.request().isNavigationRequest()) {
+      problems.push(`missing file: ${response.url()}`)
+    }
   })
   return problems
 }
