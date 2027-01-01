@@ -1,15 +1,7 @@
 {
-  "dependencyDashboardOSVVulnerabilitySummary": "all",
-  "extends": [
-    "config:recommended",
-    ":rebaseStalePrs",
-    ":automergeAll",
-    ":dependencyDashboard"
-  ],
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>tanem/renovate-config"],
   "lockFileMaintenance": {
-    "enabled": true,
-    "minimumReleaseAge": null
-  },
-  "minimumReleaseAge": "3 days",
-  "osvVulnerabilityAlerts": true
+    "automerge": true
+  }
 }
