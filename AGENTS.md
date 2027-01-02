@@ -1,4 +1,4 @@
-# Copilot Instructions
+# Agent Instructions
 
 ## Language and tone
 
@@ -50,7 +50,7 @@ A small React + TypeScript demo showing a slide-out menu driven by an XState sta
 
 ## Testing
 
-- `npm run verify` checks the built app in a real browser. Before opening a PR, follow `.claude/skills/verify-state-machines-in-react/SKILL.md`.
+- `npm run verify` checks the built app in a real browser. Before opening a PR, follow `.agents/skills/verify-state-machines-in-react/SKILL.md`.
 - Unit tests use React Testing Library with `@testing-library/jest-dom/vitest` matchers.
 - Unit test runner is Vitest (configured in `vite.config.ts`).
 - Unit test files sit alongside source files with a `.test.tsx` suffix.
